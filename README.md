@@ -1,4 +1,4 @@
-# Secretary Document Field Copy Extension
+# Secretary Document Smart Copy
 
 ## English
 
